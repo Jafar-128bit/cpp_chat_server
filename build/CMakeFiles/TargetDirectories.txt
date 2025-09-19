@@ -1,0 +1,3 @@
+/home/jafar128bit/cpp_chat_server/build/CMakeFiles/HttpServer.dir
+/home/jafar128bit/cpp_chat_server/build/CMakeFiles/edit_cache.dir
+/home/jafar128bit/cpp_chat_server/build/CMakeFiles/rebuild_cache.dir

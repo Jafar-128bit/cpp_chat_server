@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/jafar128bit/cpp_chat_server/build",
+  "command": "/usr/bin/g++ -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB -I/home/jafar128bit/cpp_chat_server/include -g -std=gnu++17 -o CMakeFiles/HttpServer.dir/src/main.cpp.o -c /home/jafar128bit/cpp_chat_server/src/main.cpp",
+  "file": "/home/jafar128bit/cpp_chat_server/src/main.cpp",
+  "output": "CMakeFiles/HttpServer.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/jafar128bit/cpp_chat_server/build",
+  "command": "/usr/bin/g++ -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB -I/home/jafar128bit/cpp_chat_server/include -g -std=gnu++17 -o CMakeFiles/HttpServer.dir/src/server.cpp.o -c /home/jafar128bit/cpp_chat_server/src/server.cpp",
+  "file": "/home/jafar128bit/cpp_chat_server/src/server.cpp",
+  "output": "CMakeFiles/HttpServer.dir/src/server.cpp.o"
+}
+]

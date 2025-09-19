@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jafar128bit/cpp_chat_server/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
